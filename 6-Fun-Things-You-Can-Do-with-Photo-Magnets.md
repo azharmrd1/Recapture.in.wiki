@@ -40,4 +40,4 @@ These could also be a unique personal gift for your friends and family. Give you
 
 Something sincere like a little gesture goes far. Sending a photo magnet for your customer as a thank-you token, for example, can help win your customer's heart. Pick the best photo of your customer/client/employee to be made into a magnet, and compose a short thank you note to go with it. Your clients will love the gesture as much as they love the photo magnets.
 
-Start making your own Photo Magnets, either for you or for your friends, family or your loved ones! The more you make, the more you save.
+Start making your own [Photo Magnets](https://recapture.in/product/photo-magnets), either for you or for your friends, family or your loved ones! The more you make, the more you save.
